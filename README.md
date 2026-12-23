@@ -4,7 +4,7 @@ Bu repo Google DeepMind tarafından yayımlanan **PaliGemma 2** (*A Versatile Fa
 
 ## İnteraktif Görselleştirme
 
-[![Canlı Simülasyon](https://img.shields.io/badge/Canlı%20Simülasyon-brightgreen?style=flat-square&logo=github)](https://sevval12345.github.io/paligemma2-analysis-and-experiments/)
+[![İnteraktif Görselleştirme](https://img.shields.io/badge/Canlı%20Simülasyon-brightgreen?style=flat-square&logo=github)](https://sevval12345.github.io/paligemma2-analysis-and-experiments/)
 ---
 
 ## Proje Bileşenleri
